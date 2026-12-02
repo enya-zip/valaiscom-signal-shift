@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://valaiscom-signal-shift.higgsfield.app/sitemap.xml

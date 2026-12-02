@@ -1,0 +1,1 @@
+Anonymous Chromium navigation to https://valaiscom-signal-shift.higgsfield.app/?qa=1 redirected to Higgsfield sign-in after successful production deploy. Local UI and rules tested; shared production scores not testable. Public access is unresolved. Community-feed publishing is outside the requested public-link-only scope. Screens are local rebuilt version.
